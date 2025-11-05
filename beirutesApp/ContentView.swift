@@ -8,7 +8,6 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State var beiruteJump: Bool = false
     var body: some View {
         VStack {
             Image(.beirute)
@@ -17,12 +16,7 @@ struct ContentView: View {
             Text("Hello, beirute")
                 .font(.title)
             
-            Button(action: {
-                self.beiruteJump.toggle()
-            }){
-                Label("", systemImage: "figure.snowboarding.circle.fill")
-            }
-            .buttonStyle(.borderedProminent)
+            ExampleView()
         }
         .padding()
     }
