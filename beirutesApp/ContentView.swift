@@ -8,26 +8,32 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State var beiruteJump: Bool = false
-    var body: some View {
-        VStack {
-            Image(.beirute)
-                .resizable()
-                .aspectRatio(contentMode: .fit)
-            Text("Hello, beirute")
-                .font(.title)
-            
-            Button(action: {
-                self.beiruteJump.toggle()
-            }){
-                Label("", systemImage: "figure.snowboarding.circle.fill")
-            }
-            .buttonStyle(.borderedProminent)
-        }
-        .padding()
+  @Environment(AppCoordinator.self) private var coordinator
+  var body: some View {
+    @Bindable var coordinator = coordinator
+    NavigationStack(path: $coordinator.path) {
+      VStack {
+        Image(
+          .beirute
+        )
+        .resizable()
+        .aspectRatio(contentMode: .fit)
+        Text(
+          "Hello, beirute"
+        )
+        .font(.title)
+
+        ExampleView()
+      }
+      .padding()
+      // Where we actually render the view from the coordinator
+      .navigationDestination(for: AppRoutes.self) { route in
+        coordinator.buildView(for: route)
+      }
     }
+  }
 }
 
 #Preview {
-    ContentView()
+  ContentView()
 }

@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct beirutesAppApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
+  @State private var coordinator = AppCoordinator()
+  var body: some Scene {
+    WindowGroup {
+      ContentView()
+        .environment(coordinator)
     }
+  }
 }
