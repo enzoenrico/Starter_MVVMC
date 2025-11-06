@@ -4,6 +4,7 @@ import SwiftUI
 enum AppRoutes: Identifiable {
   case home
   case list
+  case details
 
   var id: String {
     switch self {
@@ -11,6 +12,8 @@ enum AppRoutes: Identifiable {
       return "Home"
     case .list:
       return "List"
+    case .details:
+      return "Details"
     }
   }
 }
@@ -18,11 +21,9 @@ enum AppRoutes: Identifiable {
 protocol CoordinatorProtocol {
   // Should I separate a path per tab?
   var path: NavigationPath { get }
-  // var selectedTab: AppRoutes { get }
+  var selectedTab: AppRoutes { get }
 
-  func push(
-    _ path: AppRoutes
-  )
+  func push(_ path: AppRoutes)
   func pop()
 }
 
@@ -32,7 +33,9 @@ final class AppCoordinator: CoordinatorProtocol {
   var selectedTab: AppRoutes = .home
 
   // MARK: - Routing functions
-  func push(_ path: AppRoutes) {
+  func push(
+    _ path: AppRoutes
+  ) {
     self.path.append(path)
   }
 
@@ -46,9 +49,11 @@ extension AppCoordinator {
   func buildView(for route: AppRoutes) -> some View {
     switch route {
     case .home:
-        Text("hello")
+      Text("hello")
     case .list:
-        Text("babai")
+      Text("babai")
+    case .details:
+      Text("Details")
     }
   }
 }

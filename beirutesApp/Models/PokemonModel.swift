@@ -13,4 +13,3 @@ struct ExampleModel: Codable {
     var id: Int
     let name: String
 }
-

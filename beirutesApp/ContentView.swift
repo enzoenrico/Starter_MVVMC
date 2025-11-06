@@ -11,23 +11,19 @@ struct ContentView: View {
   @Environment(AppCoordinator.self) private var coordinator
   var body: some View {
     @Bindable var coordinator = coordinator
-    TabView {
-      Tab("Home", systemImage: "house") {
-        NavigationStack(path: $coordinator.path) {
-          ExampleView()
-        }
-        .padding()
-        // Where we actually render the view from the coordinator
-        .navigationDestination(for: AppRoutes.self) { route in
-          coordinator.buildView(for: route)
-        }
+    TabView(selection: $coordinator.selectedTab) {
+      Tab(value: AppRoutes.home) {
+          HomeView()
+      } label: {
+        Label("Home", systemImage: "house.fill")
       }
-      Tab(role: .search) {
-        NavigationStack(path: $coordinator.path) {
-          Text("hello")
-        }
-        .searchable(text: .constant(""))
+
+      Tab(value: AppRoutes.list, role: .search) {
+        ListView()
       }
+    }
+    .onChange(of: coordinator.selectedTab) {
+      print(coordinator.selectedTab)
     }
     .enableInjection()
   }

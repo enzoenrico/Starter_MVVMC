@@ -7,7 +7,7 @@
 import Foundation
 
 @Observable
-class ExampleViewModel {
+class HomeViewModel {
   private let exampleService: ExampleServiceProtocol
 
   var data: ExampleModel?
