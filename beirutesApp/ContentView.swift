@@ -11,31 +11,29 @@ struct ContentView: View {
   @Environment(AppCoordinator.self) private var coordinator
   var body: some View {
     @Bindable var coordinator = coordinator
-    NavigationStack(path: $coordinator.path) {
-      VStack {
-        Image(
-          .beirute
-        )
-        .resizable()
-        .aspectRatio(contentMode: .fit)
-        Text(
-          "Hello, beirute"
-        )
-        .font(.title)
-
-        ExampleView()
+    TabView {
+      Tab("Home", systemImage: "house") {
+        NavigationStack(path: $coordinator.path) {
+          ExampleView()
+        }
+        .padding()
+        // Where we actually render the view from the coordinator
+        .navigationDestination(for: AppRoutes.self) { route in
+          coordinator.buildView(for: route)
+        }
       }
-      .padding()
-      // Where we actually render the view from the coordinator
-      .navigationDestination(for: AppRoutes.self) { route in
-        coordinator.buildView(for: route)
+      Tab(role: .search) {
+        NavigationStack(path: $coordinator.path) {
+          Text("hello")
+        }
+        .searchable(text: .constant(""))
       }
     }
-      .enableInjection()
+    .enableInjection()
   }
 
   #if DEBUG
-  @ObserveInjection var forceRedraw
+    @ObserveInjection var forceRedraw
   #endif
 }
 

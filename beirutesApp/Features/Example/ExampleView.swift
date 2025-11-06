@@ -14,27 +14,30 @@ struct ExampleView: View {
   var body: some View {
     @Bindable var coordinator = coordinator
     VStack {
-      Text(String(describing: coordinator.path))
+      Image(
+        .beirute
+      )
+      .resizable()
+      .aspectRatio(contentMode: .fit)
+      Text("Get a random pokemon")
+        .font(.title)
       Button(
         action: {
-          // viewModel.getData()
-          // print(viewModel.data)
-          coordinator.push(.list)
-          print(coordinator.path)
+          print("Hello world")
         },
         label: {
           Label(
-            viewModel.data?.name ?? "",
+            "Fetch pokemon",
             systemImage: viewModel.isLoading || viewModel.data != nil
               ? "arrow.2.circlepath.circle.fill" : "arrow.2.circlepath.circle")
         }
       )
     }
     .buttonStyle(.borderedProminent)
-      .enableInjection()
+    .enableInjection()
   }
 
   #if DEBUG
-  @ObserveInjection var forceRedraw
+    @ObserveInjection var forceRedraw
   #endif
 }

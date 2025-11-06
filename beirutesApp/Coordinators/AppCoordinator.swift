@@ -33,7 +33,7 @@ final class AppCoordinator: CoordinatorProtocol {
 
   // MARK: - Routing functions
   func push(_ path: AppRoutes) {
-    self.path.append(path)d
+    self.path.append(path)
   }
 
   func pop() {
