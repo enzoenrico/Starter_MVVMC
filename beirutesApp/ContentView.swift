@@ -8,20 +8,32 @@
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(.beirute)
-                .resizable()
-                .aspectRatio(contentMode: .fit)
-            Text("Hello, beirute")
-                .font(.title)
-            
-            ExampleView()
-        }
-        .padding()
+  @Environment(AppCoordinator.self) private var coordinator
+  var body: some View {
+    @Bindable var coordinator = coordinator
+    NavigationStack(path: $coordinator.path) {
+      VStack {
+        Image(
+          .beirute
+        )
+        .resizable()
+        .aspectRatio(contentMode: .fit)
+        Text(
+          "Hello, beirute"
+        )
+        .font(.title)
+
+        ExampleView()
+      }
+      .padding()
+      // Where we actually render the view from the coordinator
+      .navigationDestination(for: AppRoutes.self) { route in
+        coordinator.buildView(for: route)
+      }
     }
+  }
 }
 
 #Preview {
-    ContentView()
+  ContentView()
 }

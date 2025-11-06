@@ -26,8 +26,6 @@ class ExampleService: ExampleServiceProtocol {
 
   func fetchData() async -> ExampleModel? {
     self.isLoading = true
-    print("task sleep")
-    try? await Task.sleep(for: .seconds(2))
     guard let url = URL(string: baseUrl) else {
       self.isLoading = false
       return nil
@@ -37,10 +35,14 @@ class ExampleService: ExampleServiceProtocol {
       return nil
     }
 
-    let decoded = try? JSONDecoder().decode(ExampleModel.self, from: data)
+    let decoded = try? JSONDecoder().decode(
+      ExampleModel.self,
+      from: data
+    )
     self.foundData = decoded
     self.isLoading = false
-    // should i do this?
+
+    // TODO: should i do this?
     return decoded
   }
 
