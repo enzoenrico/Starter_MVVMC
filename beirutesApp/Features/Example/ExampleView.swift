@@ -31,5 +31,10 @@ struct ExampleView: View {
       )
     }
     .buttonStyle(.borderedProminent)
+      .enableInjection()
   }
+
+  #if DEBUG
+  @ObserveInjection var forceRedraw
+  #endif
 }
