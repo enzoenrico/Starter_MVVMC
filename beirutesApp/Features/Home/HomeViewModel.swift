@@ -1,25 +1,19 @@
-//
-//  ContentView.swift
-//  beirutesApp
-//
-//  Created by Enzo Enrico on 04/11/25.
-//
 import Foundation
 
 @Observable
 class HomeViewModel {
-  private let exampleService: ExampleServiceProtocol
+  private let pokemonService: PokemonServiceProtocol
 
-  var data: ExampleModel?
+  var data: PokemonModel?
   var isLoading: Bool {
-    exampleService.isLoading
+    pokemonService.isLoading
   }
 
   init(
-    service: ExampleServiceProtocol = ExampleService(),
-    data: ExampleModel? = nil
+    service: PokemonServiceProtocol = PokemonService(),
+    data: PokemonModel? = nil
   ) {
-    self.exampleService = service
+    self.pokemonService = service
     self.data = data
   }
 
@@ -27,7 +21,7 @@ class HomeViewModel {
   public func getData() {
     self.data = nil
     Task {
-      let data = await exampleService.fetchData()
+      let data = await pokemonService.fetchData(id: Int.random(in: 1...1026))
       self.data = data
     }
   }

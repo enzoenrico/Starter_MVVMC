@@ -15,27 +15,30 @@ struct HomeView: View {
     @Bindable var coordinator = coordinator
     NavigationStack(path: $coordinator.path) {
       VStack {
-        Image(
-          .beirute
-        )
-        .resizable()
-        .aspectRatio(contentMode: .fit)
+        Image(.beirute)
+          .resizable()
+          .scaledToFit()
+
+        Text(viewModel.data?.name ?? "")
+          .font(.body)
+          .bold()
         Text("Get a random pokemon")
           .font(.title)
         Button(
           action: {
-            coordinator.push(.home)
+            viewModel.getData()
           },
           label: {
             Label(
               "Fetch pokemon",
               systemImage: viewModel.isLoading || viewModel.data != nil
-                ? "arrow.2.circlepath.circle.fill" : "arrow.2.circlepath.circle")
+                ? "arrow.2.circlepath.circle.fill" : "arrow.2.circlepath.circle"
+            )
           }
         )
         .buttonStyle(.borderedProminent)
       }
-      .navigationDestination(for: AppRoutes.self) { route in
+      .navigationDestination(for: Routes.self) { route in
         coordinator.buildView(for: route)
       }
     }

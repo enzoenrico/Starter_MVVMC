@@ -1,10 +1,10 @@
 import Foundation
 import SwiftUI
 
-enum AppRoutes: Identifiable {
+enum Routes: Identifiable, Hashable {
   case home
   case list
-  case details
+  case details(_ pokemon: PokemonModel?)
 
   var id: String {
     switch self {
@@ -21,20 +21,21 @@ enum AppRoutes: Identifiable {
 protocol CoordinatorProtocol {
   // Should I separate a path per tab?
   var path: NavigationPath { get }
-  var selectedTab: AppRoutes { get }
+  var selectedTab: Routes { get }
 
-  func push(_ path: AppRoutes)
+  func push(_ path: Routes)
   func pop()
 }
 
 @Observable
 final class AppCoordinator: CoordinatorProtocol {
   var path: NavigationPath = NavigationPath()
-  var selectedTab: AppRoutes = .home
+  var selectedTab: Routes = .home
 
   // MARK: - Routing functions
+  // TODO: change how this works, i need a array of available routes per app section, and a global one
   func push(
-    _ path: AppRoutes
+    _ path: Routes
   ) {
     self.path.append(path)
   }
@@ -46,14 +47,14 @@ final class AppCoordinator: CoordinatorProtocol {
 
 extension AppCoordinator {
   @ViewBuilder
-  func buildView(for route: AppRoutes) -> some View {
+  func buildView(for route: Routes) -> some View {
     switch route {
     case .home:
       Text("hello")
     case .list:
       Text("babai")
-    case .details:
-      Text("Details")
+    case .details(let pokemon):
+      Text(pokemon?.name ?? "ypu fuced up")
     }
   }
 }

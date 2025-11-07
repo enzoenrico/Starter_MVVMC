@@ -12,13 +12,13 @@ struct ContentView: View {
   var body: some View {
     @Bindable var coordinator = coordinator
     TabView(selection: $coordinator.selectedTab) {
-      Tab(value: AppRoutes.home) {
+      Tab(value: Routes.home) {
           HomeView()
       } label: {
         Label("Home", systemImage: "house.fill")
       }
 
-      Tab(value: AppRoutes.list, role: .search) {
+      Tab(value: Routes.list, role: .search) {
         ListView()
       }
     }
