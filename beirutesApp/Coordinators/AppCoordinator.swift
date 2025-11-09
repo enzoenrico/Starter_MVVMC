@@ -50,11 +50,15 @@ extension AppCoordinator {
   func buildView(for route: Routes) -> some View {
     switch route {
     case .home:
-      Text("hello")
+      Text("Home view")
+
     case .list:
-      Text("babai")
+      Text("List View")
+
     case .details(let pokemon):
-      Text(pokemon?.name ?? "ypu fuced up")
+      // coordinator's responsability to create the viewmodel and attatch it to the view itself
+      let viewModel = DetailsViewModel(data: pokemon)
+      DetailsView(viewModel: viewModel)
     }
   }
 }

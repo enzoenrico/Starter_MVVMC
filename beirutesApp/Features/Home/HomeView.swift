@@ -13,12 +13,16 @@ struct HomeView: View {
 
   var body: some View {
     @Bindable var coordinator = coordinator
+    // NavigationStack(path: $coordinator.path) {
     NavigationStack(path: $coordinator.path) {
       VStack {
-        Image(.beirute)
-          .resizable()
-          .scaledToFit()
-
+        ImageLoader(url: viewModel.imageUrl)
+          .onTapGesture {
+            print("pushed")
+            coordinator.push(
+              .details(viewModel.data)
+            )
+          }
         Text(viewModel.data?.name ?? "")
           .font(.body)
           .bold()
