@@ -1,0 +1,475 @@
+diff --git a/beirutesApp.xcodeproj/project.pbxproj b/Starter_MVVMC.xcodeproj/project.pbxproj
+similarity index 90%
+rename from beirutesApp.xcodeproj/project.pbxproj
+rename to Starter_MVVMC.xcodeproj/project.pbxproj
+index 24965bc..45c0bb9 100644
+--- a/beirutesApp.xcodeproj/project.pbxproj
++++ b/Starter_MVVMC.xcodeproj/project.pbxproj
+@@ -24,9 +24,9 @@
+ /* End PBXContainerItemProxy section */
+ 
+ /* Begin PBXFileReference section */
+-		5B6D01C02EB8EF52005C7666 /* beirutesApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = beirutesApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+-		5B6D01CD2EB8EF53005C7666 /* beirutesAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = beirutesAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+-		5B6D01D72EB8EF53005C7666 /* beirutesAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = beirutesAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
++		5B6D01C02EB8EF52005C7666 /* Starter_MVVMC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Starter_MVVMC.app; sourceTree = BUILT_PRODUCTS_DIR; };
++		5B6D01CD2EB8EF53005C7666 /* Starter_MVVMCTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Starter_MVVMCTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
++		5B6D01D72EB8EF53005C7666 /* Starter_MVVMCUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Starter_MVVMCUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+ /* End PBXFileReference section */
+ 
+ /* Begin PBXFileSystemSynchronizedRootGroup section */
+@@ -85,9 +85,9 @@
+ 		5B6D01C12EB8EF52005C7666 /* Products */ = {
+ 			isa = PBXGroup;
+ 			children = (
+-				5B6D01C02EB8EF52005C7666 /* beirutesApp.app */,
+-				5B6D01CD2EB8EF53005C7666 /* beirutesAppTests.xctest */,
+-				5B6D01D72EB8EF53005C7666 /* beirutesAppUITests.xctest */,
++				5B6D01C02EB8EF52005C7666 /* Starter_MVVMC.app */,
++				5B6D01CD2EB8EF53005C7666 /* Starter_MVVMCTests.xctest */,
++				5B6D01D72EB8EF53005C7666 /* Starter_MVVMCUITests.xctest */,
+ 			);
+ 			name = Products;
+ 			sourceTree = "<group>";
+@@ -95,9 +95,9 @@
+ /* End PBXGroup section */
+ 
+ /* Begin PBXNativeTarget section */
+-		5B6D01BF2EB8EF52005C7666 /* beirutesApp */ = {
++		5B6D01BF2EB8EF52005C7666 /* Starter_MVVMC */ = {
+ 			isa = PBXNativeTarget;
+-			buildConfigurationList = 5B6D01E12EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "beirutesApp" */;
++			buildConfigurationList = 5B6D01E12EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "Starter_MVVMC" */;
+ 			buildPhases = (
+ 				5B6D01BC2EB8EF52005C7666 /* Sources */,
+ 				5B6D01BD2EB8EF52005C7666 /* Frameworks */,
+@@ -110,16 +110,16 @@
+ 			fileSystemSynchronizedGroups = (
+ 				5B6D01C22EB8EF52005C7666 /* beirutesApp */,
+ 			);
+-			name = beirutesApp;
++			name = Starter_MVVMC;
+ 			packageProductDependencies = (
+ 			);
+ 			productName = beirutesApp;
+-			productReference = 5B6D01C02EB8EF52005C7666 /* beirutesApp.app */;
++			productReference = 5B6D01C02EB8EF52005C7666 /* Starter_MVVMC.app */;
+ 			productType = "com.apple.product-type.application";
+ 		};
+-		5B6D01CC2EB8EF53005C7666 /* beirutesAppTests */ = {
++		5B6D01CC2EB8EF53005C7666 /* Starter_MVVMCTests */ = {
+ 			isa = PBXNativeTarget;
+-			buildConfigurationList = 5B6D01E42EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "beirutesAppTests" */;
++			buildConfigurationList = 5B6D01E42EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "Starter_MVVMCTests" */;
+ 			buildPhases = (
+ 				5B6D01C92EB8EF53005C7666 /* Sources */,
+ 				5B6D01CA2EB8EF53005C7666 /* Frameworks */,
+@@ -133,16 +133,16 @@
+ 			fileSystemSynchronizedGroups = (
+ 				5B6D01D02EB8EF53005C7666 /* beirutesAppTests */,
+ 			);
+-			name = beirutesAppTests;
++			name = Starter_MVVMCTests;
+ 			packageProductDependencies = (
+ 			);
+ 			productName = beirutesAppTests;
+-			productReference = 5B6D01CD2EB8EF53005C7666 /* beirutesAppTests.xctest */;
++			productReference = 5B6D01CD2EB8EF53005C7666 /* Starter_MVVMCTests.xctest */;
+ 			productType = "com.apple.product-type.bundle.unit-test";
+ 		};
+-		5B6D01D62EB8EF53005C7666 /* beirutesAppUITests */ = {
++		5B6D01D62EB8EF53005C7666 /* Starter_MVVMCUITests */ = {
+ 			isa = PBXNativeTarget;
+-			buildConfigurationList = 5B6D01E72EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "beirutesAppUITests" */;
++			buildConfigurationList = 5B6D01E72EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "Starter_MVVMCUITests" */;
+ 			buildPhases = (
+ 				5B6D01D32EB8EF53005C7666 /* Sources */,
+ 				5B6D01D42EB8EF53005C7666 /* Frameworks */,
+@@ -156,11 +156,11 @@
+ 			fileSystemSynchronizedGroups = (
+ 				5B6D01DA2EB8EF53005C7666 /* beirutesAppUITests */,
+ 			);
+-			name = beirutesAppUITests;
++			name = Starter_MVVMCUITests;
+ 			packageProductDependencies = (
+ 			);
+ 			productName = beirutesAppUITests;
+-			productReference = 5B6D01D72EB8EF53005C7666 /* beirutesAppUITests.xctest */;
++			productReference = 5B6D01D72EB8EF53005C7666 /* Starter_MVVMCUITests.xctest */;
+ 			productType = "com.apple.product-type.bundle.ui-testing";
+ 		};
+ /* End PBXNativeTarget section */
+@@ -186,7 +186,7 @@
+ 					};
+ 				};
+ 			};
+-			buildConfigurationList = 5B6D01BB2EB8EF52005C7666 /* Build configuration list for PBXProject "beirutesApp" */;
++			buildConfigurationList = 5B6D01BB2EB8EF52005C7666 /* Build configuration list for PBXProject "Starter_MVVMC" */;
+ 			developmentRegion = en;
+ 			hasScannedForEncodings = 0;
+ 			knownRegions = (
+@@ -200,9 +200,9 @@
+ 			projectDirPath = "";
+ 			projectRoot = "";
+ 			targets = (
+-				5B6D01BF2EB8EF52005C7666 /* beirutesApp */,
+-				5B6D01CC2EB8EF53005C7666 /* beirutesAppTests */,
+-				5B6D01D62EB8EF53005C7666 /* beirutesAppUITests */,
++				5B6D01BF2EB8EF52005C7666 /* Starter_MVVMC */,
++				5B6D01CC2EB8EF53005C7666 /* Starter_MVVMCTests */,
++				5B6D01D62EB8EF53005C7666 /* Starter_MVVMCUITests */,
+ 			);
+ 		};
+ /* End PBXProject section */
+@@ -258,12 +258,12 @@
+ /* Begin PBXTargetDependency section */
+ 		5B6D01CF2EB8EF53005C7666 /* PBXTargetDependency */ = {
+ 			isa = PBXTargetDependency;
+-			target = 5B6D01BF2EB8EF52005C7666 /* beirutesApp */;
++			target = 5B6D01BF2EB8EF52005C7666 /* Starter_MVVMC */;
+ 			targetProxy = 5B6D01CE2EB8EF53005C7666 /* PBXContainerItemProxy */;
+ 		};
+ 		5B6D01D92EB8EF53005C7666 /* PBXTargetDependency */ = {
+ 			isa = PBXTargetDependency;
+-			target = 5B6D01BF2EB8EF52005C7666 /* beirutesApp */;
++			target = 5B6D01BF2EB8EF52005C7666 /* Starter_MVVMC */;
+ 			targetProxy = 5B6D01D82EB8EF53005C7666 /* PBXContainerItemProxy */;
+ 		};
+ /* End PBXTargetDependency section */
+@@ -491,7 +491,7 @@
+ 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+ 				SWIFT_VERSION = 5.0;
+ 				TARGETED_DEVICE_FAMILY = "1,2";
+-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/beirutesApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/beirutesApp";
++				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Starter_MVVMC.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Starter_MVVMC";
+ 			};
+ 			name = Debug;
+ 		};
+@@ -513,7 +513,7 @@
+ 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+ 				SWIFT_VERSION = 5.0;
+ 				TARGETED_DEVICE_FAMILY = "1,2";
+-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/beirutesApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/beirutesApp";
++				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Starter_MVVMC.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Starter_MVVMC";
+ 			};
+ 			name = Release;
+ 		};
+@@ -565,7 +565,7 @@
+ /* End XCBuildConfiguration section */
+ 
+ /* Begin XCConfigurationList section */
+-		5B6D01BB2EB8EF52005C7666 /* Build configuration list for PBXProject "beirutesApp" */ = {
++		5B6D01BB2EB8EF52005C7666 /* Build configuration list for PBXProject "Starter_MVVMC" */ = {
+ 			isa = XCConfigurationList;
+ 			buildConfigurations = (
+ 				5B6D01DF2EB8EF53005C7666 /* Debug */,
+@@ -574,7 +574,7 @@
+ 			defaultConfigurationIsVisible = 0;
+ 			defaultConfigurationName = Release;
+ 		};
+-		5B6D01E12EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "beirutesApp" */ = {
++		5B6D01E12EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "Starter_MVVMC" */ = {
+ 			isa = XCConfigurationList;
+ 			buildConfigurations = (
+ 				5B6D01E22EB8EF53005C7666 /* Debug */,
+@@ -583,7 +583,7 @@
+ 			defaultConfigurationIsVisible = 0;
+ 			defaultConfigurationName = Release;
+ 		};
+-		5B6D01E42EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "beirutesAppTests" */ = {
++		5B6D01E42EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "Starter_MVVMCTests" */ = {
+ 			isa = XCConfigurationList;
+ 			buildConfigurations = (
+ 				5B6D01E52EB8EF53005C7666 /* Debug */,
+@@ -592,7 +592,7 @@
+ 			defaultConfigurationIsVisible = 0;
+ 			defaultConfigurationName = Release;
+ 		};
+-		5B6D01E72EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "beirutesAppUITests" */ = {
++		5B6D01E72EB8EF53005C7666 /* Build configuration list for PBXNativeTarget "Starter_MVVMCUITests" */ = {
+ 			isa = XCConfigurationList;
+ 			buildConfigurations = (
+ 				5B6D01E82EB8EF53005C7666 /* Debug */,
+diff --git a/beirutesApp.xcodeproj/project.pbxproj.prepatch b/Starter_MVVMC.xcodeproj/project.pbxproj.prepatch
+similarity index 100%
+rename from beirutesApp.xcodeproj/project.pbxproj.prepatch
+rename to Starter_MVVMC.xcodeproj/project.pbxproj.prepatch
+diff --git a/beirutesApp.xcodeproj/project.xcworkspace/contents.xcworkspacedata b/Starter_MVVMC.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+similarity index 100%
+rename from beirutesApp.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+rename to Starter_MVVMC.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+diff --git a/beirutesApp.xcodeproj/xcuserdata/enzoenrico.xcuserdatad/xcschemes/xcschememanagement.plist b/Starter_MVVMC.xcodeproj/xcuserdata/enzoenrico.xcuserdatad/xcschemes/xcschememanagement.plist
+similarity index 100%
+rename from beirutesApp.xcodeproj/xcuserdata/enzoenrico.xcuserdatad/xcschemes/xcschememanagement.plist
+rename to Starter_MVVMC.xcodeproj/xcuserdata/enzoenrico.xcuserdatad/xcschemes/xcschememanagement.plist
+diff --git a/beirutesApp/ContentView.swift b/beirutesApp/ContentView.swift
+index 1b265d5..e8fec9a 100644
+--- a/beirutesApp/ContentView.swift
++++ b/beirutesApp/ContentView.swift
+@@ -22,15 +22,7 @@ struct ContentView: View {
+         ListView()
+       }
+     }
+-    .onChange(of: coordinator.selectedTab) {
+-      print(coordinator.selectedTab)
+-    }
+-    .enableInjection()
+   }
+-
+-  #if DEBUG
+-    @ObserveInjection var forceRedraw
+-  #endif
+ }
+ 
+ #Preview {
+diff --git a/beirutesApp/Features/Home/HomeView.swift b/beirutesApp/Features/Home/HomeView.swift
+index 7d12cb0..9a3bd75 100644
+--- a/beirutesApp/Features/Home/HomeView.swift
++++ b/beirutesApp/Features/Home/HomeView.swift
+@@ -46,10 +46,6 @@ struct HomeView: View {
+         coordinator.buildView(for: route)
+       }
+     }
+-    .enableInjection()
+   }
+ 
+-  #if DEBUG
+-    @ObserveInjection var forceRedraw
+-  #endif
+ }
+diff --git a/beirutesApp/beirutesAppApp.swift b/beirutesApp/beirutesAppApp.swift
+index 979da4f..bbfee36 100644
+--- a/beirutesApp/beirutesAppApp.swift
++++ b/beirutesApp/beirutesAppApp.swift
+@@ -9,117 +9,11 @@ import SwiftUI
+ 
+ @main
+ struct beirutesAppApp: App {
+-  @State private var coordinator = AppCoordinator()
+-  var body: some Scene {
+-    WindowGroup {
+-      ContentView()
+-        .environment(coordinator)
+-    }
+-  }
+-}
+-
+-#if canImport(HotSwiftUI)
+-@_exported import HotSwiftUI
+-#elseif canImport(Inject)
+-@_exported import Inject
+-#else
+-// This code can be found in the Swift package:
+-// https://github.com/johnno1962/HotSwiftUI
+-
+-#if DEBUG
+-import Combine
+-
+-private var loadInjectionOnce: () = {
+-        guard objc_getClass("InjectionClient") == nil else {
+-            return
+-        }
+-        #if os(macOS) || targetEnvironment(macCatalyst)
+-        let bundleName = "macOSInjection.bundle"
+-        #elseif os(tvOS)
+-        let bundleName = "tvOSInjection.bundle"
+-        #elseif os(visionOS)
+-        let bundleName = "xrOSInjection.bundle"
+-        #elseif targetEnvironment(simulator)
+-        let bundleName = "iOSInjection.bundle"
+-        #else
+-        let bundleName = "maciOSInjection.bundle"
+-        #endif
+-        let bundlePath = "/Applications/InjectionIII.app/Contents/Resources/"+bundleName
+-        guard let bundle = Bundle(path: bundlePath), bundle.load() else {
+-            return print("""
+-                ⚠️ Could not load injection bundle from \(bundlePath). \
+-                Have you downloaded the InjectionIII.app from either \
+-                https://github.com/johnno1962/InjectionIII/releases \
+-                or the Mac App Store?
+-                """)
++    @State private var coordinator = AppCoordinator()
++    var body: some Scene {
++        WindowGroup {
++            ContentView()
++                .environment(coordinator)
+         }
+-}()
+-
+-public let injectionObserver = InjectionObserver()
+-
+-public class InjectionObserver: ObservableObject {
+-    @Published var injectionNumber = 0
+-    var cancellable: AnyCancellable? = nil
+-    let publisher = PassthroughSubject<Void, Never>()
+-    init() {
+-        _ = loadInjectionOnce // .enableInjection() optional Xcode 16+
+-        cancellable = NotificationCenter.default.publisher(for:
+-            Notification.Name("INJECTION_BUNDLE_NOTIFICATION"))
+-            .sink { [weak self] change in
+-            self?.injectionNumber += 1
+-            self?.publisher.send()
+-        }
+-    }
+-}
+-
+-extension SwiftUI.View {
+-    public func eraseToAnyView() -> some SwiftUI.View {
+-        _ = loadInjectionOnce
+-        return AnyView(self)
+-    }
+-    public func enableInjection() -> some SwiftUI.View {
+-        return eraseToAnyView()
+-    }
+-    public func loadInjection() -> some SwiftUI.View {
+-        return eraseToAnyView()
+-    }
+-    public func onInjection(bumpState: @escaping () -> ()) -> some SwiftUI.View {
+-        return self
+-            .onReceive(injectionObserver.publisher, perform: bumpState)
+-            .eraseToAnyView()
+-    }
+-}
+-
+-@available(iOS 13.0, *)
+-@propertyWrapper
+-public struct ObserveInjection: DynamicProperty {
+-    @ObservedObject private var iO = injectionObserver
+-    public init() {}
+-    public private(set) var wrappedValue: Int {
+-        get {0} set {}
+-    }
+-}
+-#else
+-extension SwiftUI.View {
+-    @inline(__always)
+-    public func eraseToAnyView() -> some SwiftUI.View { return self }
+-    @inline(__always)
+-    public func enableInjection() -> some SwiftUI.View { return self }
+-    @inline(__always)
+-    public func loadInjection() -> some SwiftUI.View { return self }
+-    @inline(__always)
+-    public func onInjection(bumpState: @escaping () -> ()) -> some SwiftUI.View {
+-        return self
+-    }
+-}
+-
+-@available(iOS 13.0, *)
+-@propertyWrapper
+-public struct ObserveInjection {
+-    public init() {}
+-    public private(set) var wrappedValue: Int {
+-        get {0} set {}
+     }
+ }
+-#endif
+-#endif
+diff --git a/beirutesAppTests/beirutesAppTests.swift b/beirutesAppTests/beirutesAppTests.swift
+deleted file mode 100644
+index ddd1c15..0000000
+--- a/beirutesAppTests/beirutesAppTests.swift
++++ /dev/null
+@@ -1,17 +0,0 @@
+-//
+-//  beirutesAppTests.swift
+-//  beirutesAppTests
+-//
+-//  Created by Enzo Enrico on 03/11/25.
+-//
+-
+-import Testing
+-@testable import beirutesApp
+-
+-struct beirutesAppTests {
+-
+-    @Test func example() async throws {
+-        // Write your test here and use APIs like `#expect(...)` to check expected conditions.
+-    }
+-
+-}
+diff --git a/beirutesAppUITests/beirutesAppUITests.swift b/beirutesAppUITests/beirutesAppUITests.swift
+deleted file mode 100644
+index b6f6cd8..0000000
+--- a/beirutesAppUITests/beirutesAppUITests.swift
++++ /dev/null
+@@ -1,41 +0,0 @@
+-//
+-//  beirutesAppUITests.swift
+-//  beirutesAppUITests
+-//
+-//  Created by Enzo Enrico on 03/11/25.
+-//
+-
+-import XCTest
+-
+-final class beirutesAppUITests: XCTestCase {
+-
+-    override func setUpWithError() throws {
+-        // Put setup code here. This method is called before the invocation of each test method in the class.
+-
+-        // In UI tests it is usually best to stop immediately when a failure occurs.
+-        continueAfterFailure = false
+-
+-        // In UI tests it’s important to set the initial state - such as interface orientation - required for your tests before they run. The setUp method is a good place to do this.
+-    }
+-
+-    override func tearDownWithError() throws {
+-        // Put teardown code here. This method is called after the invocation of each test method in the class.
+-    }
+-
+-    @MainActor
+-    func testExample() throws {
+-        // UI tests must launch the application that they test.
+-        let app = XCUIApplication()
+-        app.launch()
+-
+-        // Use XCTAssert and related functions to verify your tests produce the correct results.
+-    }
+-
+-    @MainActor
+-    func testLaunchPerformance() throws {
+-        // This measures how long it takes to launch your application.
+-        measure(metrics: [XCTApplicationLaunchMetric()]) {
+-            XCUIApplication().launch()
+-        }
+-    }
+-}
+diff --git a/beirutesAppUITests/beirutesAppUITestsLaunchTests.swift b/beirutesAppUITests/beirutesAppUITestsLaunchTests.swift
+deleted file mode 100644
+index d0c3153..0000000
+--- a/beirutesAppUITests/beirutesAppUITestsLaunchTests.swift
++++ /dev/null
+@@ -1,33 +0,0 @@
+-//
+-//  beirutesAppUITestsLaunchTests.swift
+-//  beirutesAppUITests
+-//
+-//  Created by Enzo Enrico on 03/11/25.
+-//
+-
+-import XCTest
+-
+-final class beirutesAppUITestsLaunchTests: XCTestCase {
+-
+-    override class var runsForEachTargetApplicationUIConfiguration: Bool {
+-        true
+-    }
+-
+-    override func setUpWithError() throws {
+-        continueAfterFailure = false
+-    }
+-
+-    @MainActor
+-    func testLaunch() throws {
+-        let app = XCUIApplication()
+-        app.launch()
+-
+-        // Insert steps here to perform after app launch but before taking a screenshot,
+-        // such as logging into a test account or navigating somewhere in the app
+-
+-        let attachment = XCTAttachment(screenshot: app.screenshot())
+-        attachment.name = "Launch Screen"
+-        attachment.lifetime = .keepAlways
+-        add(attachment)
+-    }
+-}
